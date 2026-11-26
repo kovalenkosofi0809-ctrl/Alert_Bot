@@ -1,0 +1,3 @@
+aiogram>=3.20,<4
+alerts-in-ua>=0.4,<1
+python-dotenv>=1,<2
